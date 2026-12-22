@@ -12,5 +12,5 @@ python-multipart==0.0.32
 pydantic==2.13.5
 defusedxml==0.7.1
 cryptography==50.0.1
-pypdf==6.21.2
+pypdf==7.2.0
 striprtf==0.0.35
